@@ -1,0 +1,141 @@
+﻿<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kosmos Sayohati</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;600;800&family=Manrope:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+<div id="glow" aria-hidden="true"></div>
+
+<nav>
+  <a class="logo" href="#top"><i></i>KOSMOS</a>
+  <ul>
+    <li><a class="l" href="#sayyoralar">Sayyoralar</a></li>
+    <li><a class="l" href="#yol">Yo'nalish</a></li>
+    <li><a class="l" href="#raqamlar">Raqamlar</a></li>
+  </ul>
+  <a class="btn" href="#uchish" style="padding:10px 20px;font-size:13px">Uchish</a>
+</nav>
+
+<main id="top">
+  <div class="hero">
+    <div>
+      <span class="tag">● Yulduzlar sari sayohat</span>
+      <h1>Koinotni <span class="grad">o'z ko'zing bilan</span> his qil</h1>
+      <p>Quyosh tizimi bo'ylab 4,5 milliard yillik yo'lni bir necha daqiqada bosib o'ting. Sichqonchani siljiting, sahifani aylantiring: yulduzlar sizga ergashadi.</p>
+      <div class="btns">
+        <a class="btn p" href="#sayyoralar">Sayohatni boshlash</a>
+        <a class="btn" href="#yol">Yo'nalishni ko'rish</a>
+      </div>
+    </div>
+    <div class="scene" aria-hidden="true">
+      <div class="ring b"></div>
+      <div class="planet"></div>
+      <div class="ring"></div>
+      <div class="moon"><span></span></div>
+    </div>
+  </div>
+
+  <div class="marq" aria-hidden="true">
+    <div class="track" id="track">
+      <span>Merkuriy</span><b>✦</b><span>Venera</span><b>✦</b><span>Yer</span><b>✦</b><span>Mars</span><b>✦</b><span>Yupiter</span><b>✦</b><span>Saturn</span><b>✦</b><span>Uran</span><b>✦</b><span>Neptun</span><b>✦</b>
+    </div>
+  </div>
+
+  <section id="sayyoralar">
+    <p class="eyebrow rv">Manzillar</p>
+    <h2 class="rv">To'rt dunyo, to'rt xil kechinma</h2>
+    <p class="lead rv">Kartani sichqoncha bilan qimirlating: u 3D fazoda egiladi. Har bir sayyora o'z masofasi va o'z sharoitiga ega.</p>
+    <div class="cards">
+      <article class="card rv" data-planet="mars" role="button" tabindex="0" aria-label="Mars: 3D sayohatni boshlash" style="--c:rgba(255,120,80,.55)">
+        <div class="orb" style="background:radial-gradient(circle at 30% 28%,#ffc9a0,#d9532f 50%,#4a1408)"></div>
+        <h3>Mars</h3>
+        <p>Qizil cho'llar va Olimp tog'i: Quyosh tizimidagi eng baland vulqon, balandligi 21,9 km.</p>
+        <div class="meta"><span>Masofa <b>227 mln km</b></span><span>Sutka <b>24,6 soat</b></span></div>
+      </article>
+      <article class="card rv" data-planet="jupiter" role="button" tabindex="0" aria-label="Yupiter: 3D sayohatni boshlash" style="--c:rgba(255,190,120,.5)">
+        <div class="orb" style="background:radial-gradient(circle at 30% 28%,#fff0d2,#d9a066 45%,#7a4a2a 80%,#2a160c)"></div>
+        <h3>Yupiter</h3>
+        <p>Gaz giganti. Katta Qizil Dog' — Yerdan kattaroq bo'ron bo'lib, asrlardan beri to'xtamagan.</p>
+        <div class="meta"><span>Masofa <b>779 mln km</b></span><span>Yo'ldosh <b>95</b></span></div>
+      </article>
+      <article class="card rv" data-planet="saturn" role="button" tabindex="0" aria-label="Saturn: 3D sayohatni boshlash" style="--c:rgba(255,224,150,.45)">
+        <div class="orb" style="background:radial-gradient(circle at 30% 28%,#fff6d8,#e8cf91 45%,#8a7340 80%,#2e2410)"></div>
+        <h3>Saturn</h3>
+        <p>Halqalari muz va tosh bo'laklaridan iborat, kengligi 280 000 km, qalinligi esa atigi o'nlab metr.</p>
+        <div class="meta"><span>Masofa <b>1,43 mlrd km</b></span><span>Yo'ldosh <b>146</b></span></div>
+      </article>
+      <article class="card rv" data-planet="neptune" role="button" tabindex="0" aria-label="Neptun: 3D sayohatni boshlash" style="--c:rgba(61,160,255,.5)">
+        <div class="orb" style="background:radial-gradient(circle at 30% 28%,#c9f4ff,#3b86e8 50%,#0b2058)"></div>
+        <h3>Neptun</h3>
+        <p>Eng chekka sayyora. Shamollari soatiga 2 000 km tezlikka yetadi, bu ovozdan tezroq.</p>
+        <div class="meta"><span>Masofa <b>4,5 mlrd km</b></span><span>Yil <b>165 yer yili</b></span></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="yol">
+    <p class="eyebrow rv">Yo'nalish</p>
+    <h2 class="rv">Raketa sahifa bilan birga uchadi</h2>
+    <p class="lead rv">Pastga aylantiring va nur izi raketani qanday kuzatishini ko'ring.</p>
+    <div class="route" id="route">
+      <div class="rail"><i></i></div>
+      <div class="rocket" id="rocket"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2c3 3 4 7 3.4 11H8.6C8 9 9 5 12 2Z" fill="#e9ebff"/><circle cx="12" cy="8.5" r="1.7" fill="#3df5d0"/><path d="M8.6 13 5 17l4-1M15.4 13 19 17l-4-1" stroke="#ff5c9d" stroke-width="1.6" stroke-linejoin="round"/><path d="M10.5 15.5 12 21l1.5-5.5" fill="#ffb36b"/></svg></div>
+      <div class="step"><small>T − 00:00</small><h3>Uchirish maydoni</h3><p>Yer atmosferasini 8,5 daqiqada yengib o'tamiz, tezlik soniyasiga 7,8 km.</p></div>
+      <div class="step"><small>T + 3 kun</small><h3>Oy orbitasi</h3><p>384 400 km masofada Yer kichik ko'k shar bo'lib qoladi.</p></div>
+      <div class="step"><small>T + 7 oy</small><h3>Mars yaqinida</h3><p>Hohmann traektoriyasi bo'yicha eng tejamkor yo'l, yoqilg'i minimal sarflanadi.</p></div>
+      <div class="step"><small>T + 6 yil</small><h3>Yupiter tortishuvi</h3><p>Gravitatsion manevr kemani bepul tezlashtiradi, bu usul Voyager missiyasida ham ishlatilgan.</p></div>
+      <div class="step"><small>T + 12 yil</small><h3>Saturn halqalari</h3><p>Halqalar orasidan o'tish: eng sokin va eng chiroyli bosqich.</p></div>
+    </div>
+  </section>
+
+  <section id="raqamlar">
+    <p class="eyebrow rv">Raqamlar</p>
+    <h2 class="rv">Koinot miqyosi</h2>
+    <p class="lead rv">Sahifa bu joyga yetganda sonlar noldan o'sib chiqadi.</p>
+    <div class="stats rv">
+      <div class="stat"><strong data-n="8">0</strong><span>sayyora Quyosh atrofida</span></div>
+      <div class="stat"><strong data-n="299792">0</strong><span>km/s yorug'lik tezligi</span></div>
+      <div class="stat"><strong data-n="4600">0</strong><span>mln yil Quyosh tizimi yoshi</span></div>
+      <div class="stat"><strong data-n="200">0</strong><span>mlrd galaktika kuzatiladi</span></div>
+    </div>
+  </section>
+
+  <section class="finale" id="uchish">
+    <h2 class="rv">Uchishga <span class="grad">tayyormisiz?</span></h2>
+    <p class="rv">Yulduzlar kutmoqda. Yuqoriga qaytib, yana bir bor aylanib chiqing.</p>
+    <a class="btn p rv" href="#top">Boshiga qaytish ↑</a>
+  </section>
+</main>
+
+<footer><span>© 2026 Kosmos Sayohati</span><span>Sichqoncha: nur. Aylantirish: tezlik.</span></footer>
+
+<div id="tour" role="dialog" aria-modal="true" aria-label="3D sayohat" hidden>
+  <canvas id="tcv"></canvas>
+  <header class="tbar">
+    <div><p class="eyebrow" id="tsub"></p><h2 id="tname"></h2></div>
+    <button class="tclose" id="tclose" aria-label="Yopish">✕</button>
+  </header>
+  <aside class="tfacts" id="tfacts"></aside>
+  <div class="tpanel">
+    <div class="tdots" id="tdots"></div>
+    <small id="tstep"></small>
+    <h3 id="ttitle"></h3>
+    <p id="ttext"></p>
+    <div class="tctl"><button id="tprev">← Oldingi</button><button id="tauto">▶ Avto</button><button id="tnext">Keyingi →</button></div>
+  </div>
+  <p class="thint">Sudrab aylantiring · G‘ildirak bilan yaqinlashtiring</p>
+  <div class="tload" id="tload">Sayyora yaratilmoqda…</div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/tour.js"></script>
+</body>
+</html>
